@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+.idea/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+*.log
+data/uploads/
+data/tmp_pack1/
